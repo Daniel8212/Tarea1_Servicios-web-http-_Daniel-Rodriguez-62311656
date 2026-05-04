@@ -1,0 +1,15 @@
+{
+  "name": "TAREA1_SERVICIOS WEB(HTTP)_DANIEL Rodriguez 62311656",
+  "version": "1.0.0",
+  "description": "Prototipo de métodos HTTP con Node.js y Express",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "author": "Daniel Rodriguez",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.22.1"
+  }
+}
